@@ -22,9 +22,9 @@
   
 ### Downloads
 
-- Kinopoisk-To-Sspoisk: ![Downloads](https://img.shields.io/github/downloads/BeNDYGo/Kinopoisk-To-Sspoisk/total.svg)
+- Flagship: ![Downloads](https://img.shields.io/github/downloads/BeNDYGo/Flagship/total.svg) <a href="https://github.com/USER/REPO"><img src="https://img.shields.io/github/stars/BeNDYGo/Flagship?style=social" alt="GitHub stars">
+- Kinopoisk-To-Sspoisk: ![Downloads](https://img.shields.io/github/downloads/BeNDYGo/Kinopoisk-To-Sspoisk/total.svg) <a href="https://github.com/USER/REPO"><img src="https://img.shields.io/github/stars/BeNDYGo/Kinopoisk-To-Sspoisk?style=social" alt="GitHub stars">
 - YouTube-Watcher: ![Downloads](https://img.shields.io/github/downloads/BeNDYGo/YouTube-Watcher/total.svg)
-- Flagship: ![Downloads](https://img.shields.io/github/downloads/BeNDYGo/Flagship/total.svg)
 - GENIUS: ![Downloads](https://img.shields.io/github/downloads/BeNDYGo/GENIUS/total.svg)
 - TwitchExtension: ![Downloads](https://img.shields.io/github/downloads/BeNDYGo/TwitchExtension/total.svg)
 - Tab-Save: ![Downloads](https://img.shields.io/github/downloads/BeNDYGo/Tab-Save/total.svg)
