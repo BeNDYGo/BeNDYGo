@@ -10,6 +10,7 @@
 ### Applications
 
 - [Flagship](https://github.com/BeNDYGo/Flagship) — macOS menu bar monitor for network speed, country flag, CPU, RAM & temperature.
+- [S2T](https://github.com/BeNDYGo/S2T)Local speech-to-text for macOS
 
 ### Contributions
 
