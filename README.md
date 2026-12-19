@@ -2,15 +2,15 @@
 
 ### Extensions
 
-- [Kinopoisk-To-Sspoisk](https://github.com/BeNDYGo/Kinopoisk-To-Sspoisk) - a browser extension that lets you watch movies on Kinopoisk for free.
-- [YouTube-Watcher](https://github.com/BeNDYGo/YouTube-Watcher) - a browser extension that adds a temporary playlist to YouTube.
+- [Kinopoisk-To-Sspoisk](https://github.com/BeNDYGo/Kinopoisk-To-Sspoisk) — a browser extension that lets you watch movies on Kinopoisk for free.
+- [YouTube-Watcher](https://github.com/BeNDYGo/YouTube-Watcher) — a browser extension that adds a temporary playlist to YouTube.
 - [GENIUS](https://github.com/BeNDYGo/GENIUS) — adds a “G” button to Yandex Music and SoundCloud to open song lyrics on Genius.
-- [TwitchExtension](https://github.com/BeNDYGo/TwitchExtension) - adds buttons on Twitch to view channel statistics on TwitchTracker and SullyGnome.
+- [TwitchExtension](https://github.com/BeNDYGo/TwitchExtension) — adds buttons on Twitch to view channel statistics on TwitchTracker and SullyGnome.
 
 ### Applications
 
 - [Flagship](https://github.com/BeNDYGo/Flagship) — macOS menu bar monitor for network speed, country flag, CPU, RAM & temperature.
-- [S2T](https://github.com/BeNDYGo/S2T) - Local speech-to-text for macOS
+- [S2T](https://github.com/BeNDYGo/S2T) — Local speech-to-text for macOS
 
 ### Contributions
 
